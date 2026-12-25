@@ -1,0 +1,64 @@
+{
+  "protocol_sha256": "970ebe5567acb41e78542f7dccdc504a19f3632343a930aead8440ea351b997e",
+  "git_head": "f5cee21b04e004136b238e74ed868f7d00bd2b8d",
+  "command": [
+    "experiments/privacy_confirmation_shap/run_pcs.py",
+    "--output",
+    "experiments/privacy_confirmation_shap",
+    "--workers",
+    "4"
+  ],
+  "privacy_splits": [
+    42,
+    102,
+    256
+  ],
+  "seeds": [
+    11,
+    22,
+    33
+  ],
+  "shap_splits": [
+    42,
+    102,
+    256,
+    512,
+    1023,
+    2024,
+    3141,
+    4096,
+    5555,
+    7777
+  ],
+  "shap_generator_seeds": [
+    11,
+    22,
+    33
+  ],
+  "versions": {
+    "python": "3.13.5",
+    "numpy": "2.1.2",
+    "pandas": "2.2.2",
+    "scipy": "1.16.3",
+    "sklearn": "1.8.0",
+    "xgboost": "3.4.1",
+    "shap": "0.50.0",
+    "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O"
+  },
+  "source_sha256": {
+    "experiments/privacy_confirmation_shap/pcs.py": "414fe38b226c80c7dc8e11ad9276229f560ce6556873c8f08f8797d5a527ab0e",
+    "experiments/privacy_confirmation_shap/run_pcs.py": "d448af4de759af34325e11caa18175e66e3bcdaa3dbe8f9e2d1c4ad6023ef216",
+    "experiments/privacy_confirmation_shap/PROTOCOL.md": "970ebe5567acb41e78542f7dccdc504a19f3632343a930aead8440ea351b997e",
+    "experiments/privacy_fidelity_tstr/pft.py": "2a9c88d9ae18000dd0421b235f9960878a61008e8a8ede8f8286018ac6feb183",
+    "experiments/mps_improvement/tt_svd/ttsvd.py": "c283671fea28b7fa3e65ebd7477f6f1064f92e81dc1b6de7415d71ac5743c972",
+    "experiments/mps_improvement/tt_svd/cv_select.py": "a1fda9dd33244371c281debbc6e0adfe6c8c561f1ee02abb971fc836e5c99e70",
+    "experiments/mps_improvement/tt_svd/representation.py": "0e8285f2ae650f4adefbf290ea6cfaea4a05bea9be8bbf63836d03e8620ed46c",
+    "experiments/mps_improvement/dependency_fidelity/run_df1.py": "50b77480a76b1bb5c1b82f230be3aba441d1d69cb71acefc3f041500aecf32c7",
+    "experiments/experiment_B_mps_qcbm/evaluate_downstream_fixed.py": "a471fc820d51029f3581a0d98dd912f7c0f3c052ff64512375166315a0e9616b",
+    "run_corrected_experiments.py": "e176538dddc2147c32c5d361b74569c067d7dddfa656cd193f4ff62801087676"
+  },
+  "generators_retrained": false,
+  "test_rows_use": "SHAP explanation and classifier evaluation only; never fitted or used for any choice; not used by the privacy design",
+  "shap_method": "xgboost Booster.predict(pred_contribs=True): exact path-dependent TreeSHAP, no background sample",
+  "wall_seconds": 577.2245750427246
+}

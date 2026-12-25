@@ -1,0 +1,125 @@
+{
+  "protocol_sha256": "7a463e02222477a360bdfcfbb511fde93ed76e9501bd6a705e29856ea585779a",
+  "protocol_sha256_frozen": "7a463e02222477a360bdfcfbb511fde93ed76e9501bd6a705e29856ea585779a",
+  "git_head": "f5cee21b04e004136b238e74ed868f7d00bd2b8d",
+  "command": [
+    "experiments/privacy_fidelity_tstr/run_pft.py",
+    "--output",
+    "experiments/privacy_fidelity_tstr",
+    "--workers",
+    "4"
+  ],
+  "splits": [
+    42,
+    102,
+    256,
+    512,
+    1023,
+    2024,
+    3141,
+    4096,
+    5555,
+    7777
+  ],
+  "generator_seeds": [
+    11,
+    22,
+    33
+  ],
+  "ratios": [
+    30,
+    40,
+    50
+  ],
+  "generators": [
+    "mps_grid",
+    "mps_jitter",
+    "smote",
+    "ctrl_uniform",
+    "ctrl_marginal",
+    "gaussian_copula"
+  ],
+  "seed_rules": "see PROTOCOL.md section 2",
+  "workers": 4,
+  "threads": {
+    "OMP_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1"
+  },
+  "versions": {
+    "python": "3.13.5",
+    "numpy": "2.1.2",
+    "pandas": "2.2.2",
+    "scipy": "1.16.3",
+    "sklearn": "1.8.0",
+    "xgboost": "3.4.1",
+    "imblearn": "0.14.2",
+    "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O"
+  },
+  "source_sha256": {
+    "run_corrected_experiments.py": "e176538dddc2147c32c5d361b74569c067d7dddfa656cd193f4ff62801087676",
+    "experiments/experiment_B_mps_qcbm/evaluate_downstream_fixed.py": "a471fc820d51029f3581a0d98dd912f7c0f3c052ff64512375166315a0e9616b",
+    "experiments/experiment_B_mps_qcbm/mps_qcbm.py": "b706010068c3eb7d5ef62dee25ae260b88476f4a259fb0f88c9a86951c3c7d69",
+    "experiments/experiment_B_mps_qcbm/prepare_data.py": "3301d18c8323045150c9f208474cc3250930f9c64f437d53b8c0e7a708cfada3",
+    "experiments/experiment_B_mps_qcbm/evaluate_generation.py": "24eb60f0033097ad51d4c00a74ad443892a4380494679d11fc8f7d66881d8a15",
+    "experiments/privacy_fidelity_tstr/pft.py": "2a9c88d9ae18000dd0421b235f9960878a61008e8a8ede8f8286018ac6feb183",
+    "experiments/privacy_fidelity_tstr/run_pft.py": "86caabc9b3a2526c65a84a082d8dde78f199373dfb92f283d4321e2306ba9e8f",
+    "experiments/privacy_fidelity_tstr/PROTOCOL.md": "7a463e02222477a360bdfcfbb511fde93ed76e9501bd6a705e29856ea585779a",
+    "experiments/privacy_fidelity_tstr/PROTOCOL_DEVIATIONS.md": "a866fa4368071755e34ff00a1f3248630d0f8a800c959564230087484cb5b35b"
+  },
+  "mps_models_retrained": false,
+  "test_rows_use": "classifier evaluation and membership-inference non-members only; never fitted",
+  "wall_seconds": 75.34116816520691,
+  "outcomes": [
+    {
+      "split_seed": 42,
+      "status": "ok",
+      "seconds": 22.73203854100211
+    },
+    {
+      "split_seed": 256,
+      "status": "ok",
+      "seconds": 23.441278667000006
+    },
+    {
+      "split_seed": 512,
+      "status": "ok",
+      "seconds": 23.677591833002225
+    },
+    {
+      "split_seed": 102,
+      "status": "ok",
+      "seconds": 23.84370333300103
+    },
+    {
+      "split_seed": 1023,
+      "status": "ok",
+      "seconds": 22.86688037499698
+    },
+    {
+      "split_seed": 2024,
+      "status": "ok",
+      "seconds": 23.298751667000033
+    },
+    {
+      "split_seed": 3141,
+      "status": "ok",
+      "seconds": 23.33091216700268
+    },
+    {
+      "split_seed": 4096,
+      "status": "ok",
+      "seconds": 23.183673584000644
+    },
+    {
+      "split_seed": 7777,
+      "status": "ok",
+      "seconds": 18.819968457999494
+    },
+    {
+      "split_seed": 5555,
+      "status": "ok",
+      "seconds": 19.611021208002057
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+seed: 42
+
+data_root: ../../
+springer_artifacts: ../springer_reproduction
+
+mps:
+  bond_dim: 32         # increased from 4 to allow sufficient expressivity
+  bits_per_feature: 4
+  layers: 1
+  epochs: 50           # increased from 20 for convergence
+  learning_rate: 0.01
+  scheduler: none
+  diff_method: torch-autograd
+
+augmentation:
+  smote_ratio: 0.40        # percentage relative to minority class
+  mps_qcbm_ratios: [30, 40, 50]
+
+logging:
+  console: true
+  file: logs/experiment_B.log
+
+smoke:
+  epochs: 2
+  ratios: [30]

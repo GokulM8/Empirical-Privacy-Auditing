@@ -1,0 +1,96 @@
+{
+  "protocol_sha256": "bde0676e1f8a3b2a280ba3da49602cc5f6d5c28827e806dbc5e357ba6c6b4b7b",
+  "primary_verdict": "CONFIRMED",
+  "primary": {
+    "mean_treatment": 0.5076306042121689,
+    "mean_comparator": 0.5604523252205138,
+    "mean_difference": -0.05282172100834488,
+    "ci95_low": -0.06213441230549299,
+    "ci95_high": -0.04350902971119677,
+    "t": -12.830988456570099,
+    "p_t": 4.3444236710982955e-07,
+    "cohen_dz": -4.057514815408998,
+    "wilcoxon_exact_p": 0.001953125,
+    "n_units": 10,
+    "statement": "MPS outperformed SMOTE",
+    "splits_favouring_mps": 10
+  },
+  "secondary": {
+    "attack_tpr_at_1pct_fpr": {
+      "mean_difference": -0.04203539823008851,
+      "p_holm": 1.571910689106749e-07,
+      "statement": "MPS outperformed SMOTE"
+    },
+    "mia_auc": {
+      "mean_difference": -0.097736526324846,
+      "p_holm": 1.1655110046745567e-11,
+      "statement": "MPS outperformed SMOTE"
+    },
+    "worst_case_auc": {
+      "mean_difference": -0.08492725698547299,
+      "p_holm": 3.6533607086557475e-09,
+      "statement": "MPS outperformed SMOTE"
+    },
+    "dcr_median": {
+      "mean_difference": 0.09009913464874751,
+      "p_holm": 1.4650880294509671e-13,
+      "statement": "MPS outperformed SMOTE"
+    },
+    "frac_below_rr_p5": {
+      "mean_difference": -0.13286696121747668,
+      "p_holm": 1.571910689106749e-07,
+      "statement": "MPS outperformed SMOTE"
+    },
+    "exact_match_rate": {
+      "mean_difference": -0.011708394698085382,
+      "p_holm": 9.252302721487284e-08,
+      "statement": "MPS outperformed SMOTE"
+    }
+  },
+  "new_split_view_primary": {
+    "mean_treatment": 0.5085586226728838,
+    "mean_comparator": 0.5670461613174433,
+    "mean_difference": -0.0584875386445596,
+    "ci95_low": -0.06529135052439197,
+    "ci95_high": -0.051683726764727225,
+    "t": -21.034363380605132,
+    "p_t": 7.522617118339605e-07,
+    "cohen_dz": -7.9502420702350065,
+    "wilcoxon_exact_p": 0.015625,
+    "n_units": 7,
+    "statement": "MPS outperformed SMOTE",
+    "splits_favouring_mps": 7
+  },
+  "new_split_view_secondary": {
+    "attack_tpr_at_1pct_fpr": {
+      "mean_difference": -0.04185981177131621,
+      "p_holm": 4.050829556603125e-05,
+      "statement": "MPS outperformed SMOTE"
+    },
+    "mia_auc": {
+      "mean_difference": -0.09580420541050938,
+      "p_holm": 8.537387492539692e-08,
+      "statement": "MPS outperformed SMOTE"
+    },
+    "worst_case_auc": {
+      "mean_difference": -0.08340542143666359,
+      "p_holm": 5.2980398964502215e-06,
+      "statement": "MPS outperformed SMOTE"
+    },
+    "dcr_median": {
+      "mean_difference": 0.08932930908960766,
+      "p_holm": 6.280903777206283e-09,
+      "statement": "MPS outperformed SMOTE"
+    },
+    "frac_below_rr_p5": {
+      "mean_difference": -0.13903499544147555,
+      "p_holm": 2.906365985877351e-05,
+      "statement": "MPS outperformed SMOTE"
+    },
+    "exact_match_rate": {
+      "mean_difference": -0.010870327512448244,
+      "p_holm": 6.443207805467191e-06,
+      "statement": "MPS outperformed SMOTE"
+    }
+  }
+}

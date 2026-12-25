@@ -1,0 +1,12 @@
+imbalanced-learn
+matplotlib
+numpy
+pandas
+pennylane
+pytest
+PyYAML
+scikit-learn
+scipy
+seaborn
+torch
+xgboost

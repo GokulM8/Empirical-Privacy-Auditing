@@ -1,0 +1,27 @@
+{
+  "protocol_sha256": "7a463e02222477a360bdfcfbb511fde93ed76e9501bd6a705e29856ea585779a",
+  "primary": {
+    "mean_treatment": 0.19743906470028236,
+    "mean_comparator": 0.08330377864631563,
+    "mean_difference": 0.11413528605396672,
+    "ci95_low": 0.11074317251106755,
+    "ci95_high": 0.1175273995968659,
+    "p_t": 5.900136554327398e-14,
+    "wilcoxon_exact_p": 0.001953125,
+    "cohen_dz": 24.0697913153807,
+    "positive_differences": 10,
+    "statement": "MPS outperformed SMOTE"
+  },
+  "primary_sanity": {
+    "S1_ctrl_uniform_highest_on_splits": 10,
+    "S1_required": 9,
+    "S1_holds": true,
+    "S2_rho_mean": 0.1664361399897548,
+    "S2_next_to_noise": false
+  },
+  "primary_mps_win": true,
+  "track_E_secondary": "MPS outperformed SMOTE (mps_jitter dcr_median@r30; mps_jitter dcr_median@r40; mps_jitter dcr_p5@r50; mps_jitter frac_below_rr_p5@r50; mps_jitter nndr_median@r50; mps_jitter exact_match_rate@r50; mps_jitter mia_auc_dev@r50; mps_grid dcr_median@r30; mps_grid dcr_median@r40; mps_grid dcr_p5@r50; mps_grid frac_below_rr_p5@r50; mps_grid nndr_median@r50; mps_grid exact_match_rate@r50; mps_grid mia_auc_dev@r50; mps_grid dcr_median@r50)",
+  "track_D": "SMOTE outperformed MPS (mps_jitter wasserstein_std_mean; mps_jitter js_mean; mps_jitter corr_diff_pearson; mps_jitter corr_diff_spearman; mps_jitter mmd2; mps_jitter discriminator_auc_dev; mps_jitter cluster_mix_dev; mps_grid wasserstein_std_mean; mps_grid js_mean; mps_grid corr_diff_pearson; mps_grid corr_diff_spearman; mps_grid mmd2; mps_grid discriminator_auc_dev; mps_grid cluster_mix_dev)",
+  "track_B_xgboost": "SMOTE outperformed MPS (mps_jitter f1; mps_jitter pr_auc; mps_jitter roc_auc; mps_grid f1; mps_grid pr_auc; mps_grid roc_auc)",
+  "track_B_logistic": "SMOTE outperformed MPS (mps_jitter pr_auc; mps_jitter roc_auc; mps_grid pr_auc; mps_grid roc_auc)"
+}

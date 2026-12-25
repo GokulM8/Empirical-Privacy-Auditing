@@ -1,0 +1,27 @@
+{
+  "protocol_sha256": "970ebe5567acb41e78542f7dccdc504a19f3632343a930aead8440ea351b997e",
+  "primary": {
+    "mean_treatment": 0.5054652278038344,
+    "mean_comparator": 0.5450667076610115,
+    "mean_difference": -0.0396014798571772,
+    "ci95_low": -0.0572691497398629,
+    "ci95_high": -0.021933809974491496,
+    "p_t": 0.0008543608789371659,
+    "wilcoxon_exact_p": 0.00390625,
+    "positive_differences": 0,
+    "n_units": 9,
+    "statement": "MPS outperformed SMOTE"
+  },
+  "primary_split_level_sensitivity": {
+    "mean_difference": -0.03960147985717718,
+    "ci95_low": -0.07692606796658494,
+    "ci95_high": -0.002276891747769419,
+    "p_t": 0.04478497984257976,
+    "wilcoxon_exact_p": 0.25,
+    "n_units": 3,
+    "statement": "MPS outperformed SMOTE"
+  },
+  "P1": "MPS outperformed SMOTE on dcr_median; dcr_p5; frac_below_rr_p5; exact_match_rate; mia_auc_dev; nndr_median",
+  "P2": "MPS outperformed SMOTE on model_attack_auc; model_attack_tpr_at_1pct_fpr; model_attack_tpr_at_1pct_fpr",
+  "S": "SMOTE outperformed MPS on attribution_distance_vs_original (augmentation); attribution_distance_vs_original (tstr); kendall_tau_vs_original (tstr)"
+}

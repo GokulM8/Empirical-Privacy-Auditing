@@ -14,7 +14,13 @@ This package contains the principal source files and supporting protocols for th
 
 ## Dataset note
 
-The original `diabetes_prediction_dataset.csv` is deliberately not included. The repository's own README notes that the Kaggle dataset carries no open license. Obtain it from its cited source and verify that your use and redistribution comply with the source terms. Place the file where the original scripts expect it, or update the configured data path.
+The original `diabetes_prediction_dataset.csv` is deliberately not included in this repository. The dataset can be obtained from its original source:
+
+**Source:** [Diabetes Prediction Dataset – Kaggle](https://www.kaggle.com/datasets/iammustafatz/diabetes-prediction-dataset/data)
+
+The Kaggle dataset does not specify an open license. Users are responsible for reviewing the dataset's terms and verifying that their intended use and redistribution comply with the applicable conditions.
+
+After obtaining the dataset, place `diabetes_prediction_dataset.csv` in the location expected by the original experiment scripts, or update the configured data path accordingly.
 
 ## Environment
 
